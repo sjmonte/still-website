@@ -1,0 +1,18 @@
+# Still
+
+> Still is a small wearable from Alleviate for vertigo and motion sickness. It hooks over either ear and rests on the bone just behind it, giving a gentle, continuous vibration. It contains no medication. Still is in development and not yet approved for sale.
+
+## Key facts
+
+- Maker: Alleviate (Australia)
+- What it is: a behind-the-ear wearable, about 11 g (design target), one side button, a soft status light
+- Fit: either ear; the ear canal stays open
+- How it works: a gentle, continuous vibration on the bone behind the ear
+- Early result: 80% of people in Alleviate's study had a significant reduction in vertigo or motion sickness symptoms. The full study will be published.
+- Expected launch price: US$249 in the United States, A$379 in Australia (including GST). Founding price for the first 100 people on the list: US$199 (A$299). No orders are being taken until Still is approved for sale.
+- Design targets: around 12 hours of battery, about 90 minutes to charge on a magnetic USB-C cable, IPX4, pod about 23 × 30 mm and 9 mm deep
+- Still is not a diagnosis and does not treat the cause of vertigo. It does not replace seeing a doctor.
+
+## Pages
+
+- [Still](https://still-website-six.vercel.app/): the product page, with questions and answers and the waiting list
