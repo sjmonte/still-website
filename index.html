@@ -298,7 +298,6 @@ sup a{text-decoration:none;color:var(--sage-deep);font-weight:700}
 .moment .big{margin:clamp(18px,2vw,28px) auto 0;max-width:20em;font-size:clamp(22px,2.2vw,32px);line-height:1.3;letter-spacing:-.02em;font-weight:550}
 .moment .body{margin:16px auto 0;color:rgba(250,249,245,.7)}
 .moment sup a{color:var(--sage-light)}
-.interlude{padding:clamp(40px,6vw,96px) 0 var(--sec)}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.4vw,20px)}
 .gallery figure{margin:0}
 .gallery .frame{aspect-ratio:4/5}
@@ -369,8 +368,6 @@ sup a{text-decoration:none;color:var(--sage-deep);font-weight:700}
   .hero-full{min-height:520px}
   .hero-full .actions{flex-wrap:nowrap;gap:10px}
   .hero-full .actions .btn{flex:1 1 auto;min-width:0;padding:0 14px;gap:8px;white-space:nowrap;font-size:clamp(13.5px,3.9vw,15px)}
-  .interlude .wrap{padding-left:0;padding-right:0}
-  .interlude .film{border-radius:0}
   #fit .fit-stage{aspect-ratio:auto!important;height:var(--stage-h,30svh);max-height:none}
 }
 @media (max-width:860px){
@@ -378,9 +375,6 @@ sup a{text-decoration:none;color:var(--sage-deep);font-weight:700}
   .hero-full{margin-top:0}
   .sig-link{padding:0;height:20px}
   .sig-link svg{width:107px;height:19px;display:block}
-  .interlude .film{aspect-ratio:auto;overflow:visible;padding-bottom:54px;background:none}
-  .interlude .film video{height:auto;aspect-ratio:16/9}
-  .interlude .film .film-ctl{right:max(var(--g),env(safe-area-inset-right,0px))}
   #fit .fit-stage img{transition:opacity .3s ease,transform 1.8s var(--ease)}
   #fit .fit-stage img.on{transition:opacity .55s var(--ease) .26s,transform 1.8s var(--ease) .26s}
 }
@@ -398,7 +392,6 @@ sup a{text-decoration:none;color:var(--sage-deep);font-weight:700}
   .hero-full .label{margin-bottom:10px}
   .hero-bottom .actions{margin-top:4px}
   .hero-full .actions .btn{min-height:44px}
-  .interlude .film{width:min(100%,calc((100vh - 140px) * 16 / 9));width:min(100%,calc((100svh - 140px) * 16 / 9));margin:0 auto}
 }
 .btn{--rad:999px;position:relative;min-height:0;height:44px;padding:0 22px;gap:0;border:0;border-radius:999px;
   font:550 15px/1 var(--ui);letter-spacing:-.01em;box-shadow:none!important;background-image:none!important;
@@ -659,7 +652,6 @@ sup a{text-decoration:none;color:var(--sage-deep);font-weight:700}
 .film-alt{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none;z-index:0;background:transparent}
 .film-end{z-index:1}
 [data-alt="playing"] .film-mov,[data-alt="ended"] .film-end,[data-alt="still"] .film-end{opacity:1}
-@media (max-width:860px){.interlude .film .film-alt{height:auto;aspect-ratio:16/9}}
 @media (max-width:860px){
   .hero-full .hero-film video,.hero-full .hero-film .film-alt{transform-origin:50.7% 45.3%;transform:none;transition:none;will-change:transform}
   .hero-full.settled .hero-film video,.hero-full.settled .hero-film .film-alt{transform:translateY(var(--sy,0px)) scale(var(--ss,1));
@@ -763,7 +755,6 @@ sup a{text-decoration:none;color:var(--sage-deep);font-weight:700}
 .specs dl div::before,.specs dl div:last-child::after{transition-duration:.8s}
 .specs dl > div{--d:0ms!important}
 .foot .top p{max-width:22em;text-wrap:balance;line-height:1.3}
-@media (max-width:860px){.interlude{padding-bottom:calc(var(--sec) * .5)}}
 h1,h2,.serif,.hero-full h1,.statement h2,.moments h2,.faq h2,#fit h2,.lightband-copy h2{font-family:var(--serif);font-weight:700;letter-spacing:-.035em}
 h1,.hero-full h1{line-height:1.04}
 h2,.statement h2,.moments h2,.faq h2{line-height:1.08}
@@ -903,14 +894,6 @@ h3{line-height:1.3}
     </div>
   </div>
 </section>
-
-<section class="interlude" aria-label="Still, five in unison">
-  <div class="wrap wide">
-    <figure class="film rv" data-film data-dur="6.04"><video muted playsinline preload="none" poster="media/film/five-in-unison-start-v03.webp" data-end="media/film/five-in-unison-end-v03.webp" width="1920" height="1080" aria-label="One Still separates into five identical devices that fan out in an even row, then gather back into a single device at rest on warm ivory."><source src="media/film/still_film_five-in-unison_16x9_v04_phone.mp4" type="video/mp4" media="(max-width:860px)"><source src="media/film/still_film_five-in-unison_16x9_v04.mp4" type="video/mp4"></video><div class="film-ctl"><button class="film-btn glass" type="button" aria-label="Pause film" tabindex="-1"><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="4.2" y="3.2" width="2.5" height="9.6" rx="1"/><rect x="9.3" y="3.2" width="2.5" height="9.6" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.2 3.6v8.8c0 .55.6.88 1.06.58l6.8-4.4a.7.7 0 0 0 0-1.16l-6.8-4.4c-.46-.3-1.06.03-1.06.58z"/></svg><svg class="i-replay" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.6 6.2A4.9 4.9 0 1 1 3.4 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3.2 2.8v3.6h3.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="film-pill glass" aria-hidden="true"><span class="film-bar"><i></i></span></span></div></figure>
-  </div>
-</section>
-
-
 
 <section class="sec app" aria-labelledby="h-app">
   <div class="wrap">
